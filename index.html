@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stone Paper Scissor</title>
+  <link rel="stylesheet" href="Style-S.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Stone ✊ Paper ✋ Scissor ✌️</h1>
+
+    <section class="scoreboard">
+      <div class="score">
+        <h3>You</h3>
+        <p id="player-score">0</p>
+      </div>
+      <div class="vs">VS</div>
+      <div class="score">
+        <h3>Computer</h3>
+        <p id="computer-score">0</p>
+      </div>
+    </section>
+
+    <section class="choices">
+      <button class="choice" data-choice="stone" aria-label="Stone">✊<span>Stone</span></button>
+      <button class="choice" data-choice="paper" aria-label="Paper">✋<span>Paper</span></button>
+      <button class="choice" data-choice="scissor" aria-label="Scissor">✌️<span>Scissor</span></button>
+    </section>
+
+    <section class="result">
+      <p id="round-result">Make your move!</p>
+      <div class="hands">
+        <div>
+          <small>You picked</small>
+          <p id="player-pick">—</p>
+        </div>
+        <div>
+          <small>Computer picked</small>
+          <p id="computer-pick">—</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="reset">Reset</button>
+      <label>
+        First to
+        <select id="target-score">
+          <option value="3">3</option>
+          <option value="5" selected>5</option>
+          <option value="7">7</option>
+        </select>
+        wins
+      </label>
+    </section>
+
+    <footer>
+      <small>Made with ❤ — Simple JS Game</small>
+    </footer>
+  </main>
+
+  <script src="Script-S.js"></script>
+</body>
+</html>
